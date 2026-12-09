@@ -1,147 +1,158 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset = "UTF-8">
-<title>contact me</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>contact me</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<h1>Contact Me</h1>
-<p>I welcome questions, ideas, feedback, and opportunities to connect.</p>
-<nav>
-<a href="index.html">Home</a> |
-<a href="aboutme.html">About Me</a> |
-<a href="skills.html">Skills & Education</a> |
-<a href="projects.html">Projects & Achievements</a> |
-<a href="media.html">My Media & Interests</a> |
-<a href="contactme.html">Contact Me</a>
-</nav>
+	<div class="top-bar">
+  <span class="top-bar-left">YM. / Personal Portfolio</span>
+  <span class="top-bar-right">Learning · Creating · Growing</span>
+</div>
+  <header class="site-header">
+    <a class="logo" href="index.html">YM<span>.</span></a>
+    <nav id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="aboutme.html">About Me</a>
+      <a href="skills.html">Skills &amp; Education</a>
+      <a href="projects.html">Projects &amp; Achievements</a>
+      <a href="media.html">My Media &amp; Interests</a>
+      <a href="contactme.html" aria-current="page">Contact Me</a>
+    </nav>
+  </header>
 
-<h2>Contact Information</h2>
-  <p>
-    <em>Email: <a href="mailto:"yeabseramengesha6@gmail.com">yeabseramengesha6@gmail.com</a></em><br>
-    <em>Website: My Personal Website</em>
-  </p>
-  
+  <main>
+    
+    <section class="contact-layout">
+      <aside class="contact-card band-dark">
+        <h2>Contact Information</h2>
+        <p><strong>Email</strong> <a href="mailto:yeabseramengesha6@gmail.com">yeabseramengesha6@gmail.com</a></p>
+        <p><strong>Website</strong> My Personal Website</p>
+      </aside>
 
-  <hr>
+      <div class="form-area">
+        <h2>Send Me a Message</h2>
 
-  <h2>Send Me a Message</h2>
+        <form id="contact-form">
+          <fieldset>
+            <legend>Personal Information</legend>
 
-  <form>
-    <fieldset>
-      <legend>Personal Information</legend>
+            <div class="field">
+              <label class="req" for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Enter your full name" required>
+            </div>
 
-      <p>
-        <label for="name">Full Name:</label><br>
-        <input type="text" id="name" placeholder="Enter your full name">
-      </p>
+            <div class="field-row">
+              <div class="field">
+                <label class="req" for="email">Email Address</label>
+                <input type="email" id="email" placeholder="you@example.com" required>
+              </div>
+              <div class="field">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+251 9XX XXX XXX">
+              </div>
+            </div>
 
-      <p>
-        <label for="email">Email Address:</label><br>
-        <input type="email" id="email" placeholder="you@example.com">
-      </p>
+            <div class="field">
+              <label for="website">Your Website</label>
+              <input type="url" id="website" placeholder="https://example.com">
+            </div>
+          </fieldset>
 
-      <p>
-        <label for="phone">Phone Number:</label><br>
-        <input type="tel" id="phone" placeholder="+251 9XX XXX XXX">
-      </p>
+          <fieldset>
+            <legend>Message Details</legend>
 
-      <p>
-        <label for="website">Your Website:</label><br>
-        <input type="url" id="website" placeholder="https://example.com">
-      </p>
-    </fieldset>
+            <div class="field">
+              <label class="req" for="subject">Subject</label>
+              <select id="subject" required>
+                <option value="">-- Select a subject --</option>
+                <option value="question">General Question</option>
+                <option value="feedback">Feedback</option>
+                <option value="opportunity">Opportunity</option>
+              </select>
+            </div>
 
-    <fieldset>
-      <legend>Message Details</legend>
+            <div class="field">
+              <p class="group-label">How did you find my website?</p>
+              <div class="choices">
+                <div class="choice">
+                  <input type="radio" id="search" name="found" value="search">
+                  <label for="search">Search Engine</label>
+                </div>
+                <div class="choice">
+                  <input type="radio" id="social" name="found" value="social">
+                  <label for="social">Social Media</label>
+                </div>
+                <div class="choice">
+                  <input type="radio" id="friend" name="found" value="friend">
+                  <label for="friend">Friend or Colleague</label>
+                </div>
+              </div>
+            </div>
 
-      <p>
-        <label for="subject">Subject:</label><br>
-        <input type="text" id="subject" placeholder="What is this about?">
-      </p>
+            <div class="field">
+              <label class="req" for="message">Your Message</label>
+              <textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+          </fieldset>
 
-      <p>
-        <label for="message">Message:</label><br>
-        <textarea id="message" rows="5" cols="40" placeholder="Write your message here"></textarea>
-      </p>
-    </fieldset>
+          <fieldset>
+            <legend>Optional Information</legend>
 
-    <p>
-      <button type="submit">Send Message</button>
-    </p>
-  </form>
+            <div class="field-row">
+              <div class="field">
+                <label for="date">Preferred Contact Date</label>
+                <input type="date" id="date">
+              </div>
+              <div class="field">
+                <label for="color">Choose a Favourite Color</label>
+                <input type="color" id="color">
+              </div>
+            </div>
 
-<legend>Message Details</legend>
+            <div class="field">
+              <label for="rating">Rate My Website (1–10)</label>
+              <input type="range" id="rating" min="1" max="10">
+              <div class="range-scale">
+                <span>1 — Needs improvement</span>
+                <span>10 — Excellent</span>
+              </div>
+            </div>
 
-      <p>
-        <label for="subject">Subject:</label><br>
-        <select id="subject">
-          <option value="">-- Select a subject --</option>
-          <option value="question">General Question</option>
-          <option value="feedback">Feedback</option>
-          <option value="opportunity">Opportunity</option>
-        </select>
-      </p>
+            <div class="choice">
+              <input type="checkbox" id="reply">
+              <label for="reply">I would like a reply to my message.</label>
+            </div>
+          </fieldset>
 
-      <p>How did you find my website?</p>
-      <p>
-        <input type="radio" id="search" name="found" value="search">
-        <label for="search">Search Engine</label><br>
+          <div class="form-actions">
+            <button type="submit">Submit Message →</button>
+            <button type="reset">Clear Form</button>
+          </div>
+          <p class="form-note">Fields marked with * are required. Your browser will check the required fields and input formats before submitting.</p>
+        </form>
+      </div>
+    </section>
 
-        <input type="radio" id="social" name="found" value="social">
-        <label for="social">Social Media</label><br>
+    <section>
+      <h2>Other Ways to Connect</h2>
+      <p>You can also connect with me through professional networks or other platforms.</p>
+      <ul class="connect-links">
+        <li><a href="https://www.linkedin.com">LinkedIn</a></li>
+        <li><a href="https://www.github.com">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
 
-        <input type="radio" id="friend" name="found" value="friend">
-        <label for="friend">Friend or Colleague</label>
-      </p>
+<footer class="site-footer">
+    <p>&copy; 2026 Yeabsera. Personal website.</p>
+    <div class="footer-links">
+      <a href="contactme.html">Contact Me</a>
+    </div>
+  </footer>
 
-      <p>
-        <label for="message">Your Message:</label><br>
-        <textarea id="message" rows="5" cols="30" placeholder="Write your message here..."></textarea>
-      </p>
-    </fieldset>
-
-    <fieldset>
-      <legend>Optional Information</legend>
-
-      <p>
-        <label for="date">Preferred Contact Date:</label><br>
-        <input type="date" id="date">
-      </p>
-
-      <p>
-        <label for="color">Choose a Favourite Color:</label><br>
-        <input type="color" id="color">
-      </p>
-
-      <p>
-        <label for="rating">Rate My Website (1–10):</label><br>
-        <input type="range" id="rating" min="1" max="10">
-      </p>
-
-      <p>
-        <input type="checkbox" id="reply">
-        <label for="reply">I would like a reply to my message.</label>
-      </p>
-    </fieldset>
-
-    <p>
-      <button type="submit">Submit Message</button>
-      <button type="reset">Clear Form</button>
-    </p>
-  </form>
-
-  <h2>Other Ways to Connect</h2>
-  <p>You can also connect with me through professional networks or other platforms.</p>
-
-  <ul>
-    <li><a href="https://www.linkedin.com">LinkedIn</a></li>
-    <li><a href="https://www.github.com">GitHub</a></li>
-  </ul>
-
-  <p>&copy; 2026 Yeabsera Mengesha. Personal website.</p>
-  <p>Thank you for visiting my website.</p>
-  <p><a href="index.html">Return to Home</a></p>
 
 </body>
 </html>

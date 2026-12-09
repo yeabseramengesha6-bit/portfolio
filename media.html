@@ -1,87 +1,162 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My Media &amp; Interests</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+	<div class="top-bar">
+  <span class="top-bar-left">YM. / Personal Portfolio</span>
+  <span class="top-bar-right">Learning · Creating · Growing</span>
+</div>
+  <header class="site-header">
+    <a class="logo" href="index.html">YM<span>.</span></a>
+    <nav id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="aboutme.html">About Me</a>
+      <a href="skills.html">Skills &amp; Education</a>
+      <a href="projects.html">Projects &amp; Achievements</a>
+      <a href="media.html" aria-current="page">My Media &amp; Interests</a>
+      <a href="contactme.html">Contact Me</a>
+    </nav>
+  </header>
+<main class="media-page">
+    
 
-  <h1>My Media &amp; Interests</h1>
-  <p>The music I enjoy, the videos I watch, and the things I love learning.</p>
-<nav>
-<a href="index.html">Home</a> |
-<a href="aboutme.html">About Me</a> |
-<a href="skills.html">Skills & Education</a> |
-<a href="projects.html">Projects & Achievements</a> |
-<a href="media.html">My Media & Interests</a> |
-<a href="contactme.html">Contact Me</a>
-</nav>
-<h2>My Favourite Music</h2>
-  <p>Music can help me relax, focus, and enjoy my free time.</p>
+    <section>
+      <h2>My Favourite Music</h2>
+      <div class="content">
+        <p>Music can help me relax, focus, and enjoy my free time.</p>
+        <div class="media-box">
+          <audio controls preload="metadata">
+            <source src="audio/powertrip.m4a" type="audio/mp4">
+            Your browser does not support the audio element.
+          </audio>
+        </div>
+      </div>
+    </section>
 
-  <audio controls>
-    <source src="powertrip.m4a" type="audio/mp4">
-  </audio>
-</body>
-</html>
-<hr>
+    <section>
+      <h2>My Favourite Videos</h2>
+<p>Videos are another way I explore ideas,learn practical skills, and share experiences.</p>
+      <div class="content">
+        <div class="media-box">
+          <h3>A Video from My Collection</h3>
+          <video controls preload="metadata">
+            <source src="video/yeee.mp4" type="video/mp4">
+            Your browser does not support the video element.
+          </video>
+        </div>
+        <p>I can use this section to share a learning video, a personal recording, or another video I am allowed to publish.</p>
+      </div>
+    </section>
 
-  <h2>My Favourite Videos</h2>
-  <h3>A Video from My Collection</h3>
+    <section>
+  <h2>Learn from YouTube</h2>
 
-  <video width="400" controls>
-    <source src="yeee.mp4" type="video/mp4">
-  </video>
+  <div class="video-split">
 
-  <p>I can use this section to share a learning video, a personal recording, or another video I am allowed to publish.</p>
+    <div class="video-frame">
+      <iframe
+        src="https://www.youtube.com/embed/eKFTSSKCzWA"
+        title="Relaxing Nature Sounds - Forest and Waterfall"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
 
-  <hr>
+    <div class="video-info">
+      <p class="eyebrow">ONLINE LEARNING</p>
 
-<h2>Learn from YouTube</h2>
-  <p>I use online videos to learn new skills and explore ideas. The embedded video below is an example.</p>
+      <h3>Learning beyond the classroom.</h3>
 
-  <iframe
-  width="460"
-  height="260"
-  src="https://www.youtube.com/embed/eKFTSSKCzWA"
-  title="Relaxing Nature Sounds - Forest and Waterfall"
-  allowfullscreen>
-</iframe>
-  <hr>
+      <p>
+        I use online videos to learn new skills and explore ideas.
+        The embedded video is an example of how YouTube content
+        can be included in a personal website.
+      </p>
 
+      <a href="https://www.youtube.com" class="link">
+        Explore YouTube
+      </a>
+    </div>
+
+  </div>
+</section>
+    <section>
   <h2>Topics I Enjoy Exploring</h2>
-  <ul>
-    <li>Technology
-      <ul>
-        <li>Web development</li>
-        <li>Software engineering</li>
-      </ul>
-    </li>
-    <li>Personal development
-      <ul>
-        <li>Communication</li>
-        <li>Leadership</li>
-      </ul>
-    </li>
-    <li>Other interests
-      <ul>
-        <li>Add a hobby you enjoy.</li>
-        <li>Add another topic you want to explore.</li>
-      </ul>
-    </li>
-  </ul>
 
-  <h2>Useful Learning Resources</h2>
-  <p>These websites help me explore web technologies:</p>
+  <div class="topic-grid">
 
-  <ul>
-    <li><a href="https://developer.mozilla.org/en-US/docs/Learn/HTML">MDN HTML Guide</a></li>
-    <li><a href="https://www.w3schools.com/html/">W3Schools HTML Tutorial</a></li>
-    <li><a href="https://www.youtube.com">YouTube</a></li>
-  </ul>
+    <div class="topic-column">
+      <h3>Technology</h3>
 
-  <p>&copy; 2026 Yeabsera. Personal website.</p>
-  <p>Stay curious. Keep learning.</p>
+      <ul>
+        <li>Web development
+          <ul>
+            <li>HTML and CSS</li>
+            <li>Frontend development</li>
+          </ul>
+        </li>
+
+        <li>Software engineering
+          <ul>
+            <li>Programming</li>
+            <li>Software design</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="topic-column">
+      <h3>Personal Development</h3>
+
+      <ul>
+        <li>Communication
+          <ul>
+            <li>Expressing ideas clearly</li>
+            <li>Listening and collaboration</li>
+          </ul>
+        </li>
+
+        <li>Leadership
+          <ul>
+            <li>Teamwork</li>
+            <li>Continuous learning</li>
+          </ul>
+        </li>
+
+        <li>Other interests
+          <ul>
+            <li>Add a hobby you enjoy.</li>
+            <li>Add another topic you want to explore.</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+    <section>
+      <h2>Useful Learning Resources</h2>
+      <p>These websites help me explore web technologies:</p>
+      <ul class="resource-list">
+        <li class="card"><a href="https://developer.mozilla.org/en-US/docs/Learn/HTML">MDN HTML Guide</a></li>
+        <li class="card"><a href="https://www.w3schools.com/html/">W3Schools HTML Tutorial</a></li>
+        <li class="card"><a href="https://www.youtube.com">YouTube</a></li>
+      </ul>
+    </section>
+  </main>
+
+ <footer class="site-footer">
+    <p>&copy; 2026 Yeabsera. Personal website.</p>
+    <div class="footer-links">
+      <a href="contactme.html">Contact Me</a>
+    </div>
+  </footer>
 
 </body>
 </html>
